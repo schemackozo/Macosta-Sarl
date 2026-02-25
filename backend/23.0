@@ -1,0 +1,17 @@
+Collecting django-filter
+  Downloading django_filter-25.2-py3-none-any.whl.metadata (5.1 kB)
+Collecting Django>=5.2 (from django-filter)
+  Downloading django-6.0.2-py3-none-any.whl.metadata (3.9 kB)
+Requirement already satisfied: asgiref>=3.9.1 in c:\users\jakep\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from Django>=5.2->django-filter) (3.11.1)
+Requirement already satisfied: sqlparse>=0.5.0 in c:\users\jakep\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from Django>=5.2->django-filter) (0.5.5)
+Requirement already satisfied: tzdata in c:\users\jakep\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from Django>=5.2->django-filter) (2025.3)
+Downloading django_filter-25.2-py3-none-any.whl (94 kB)
+Downloading django-6.0.2-py3-none-any.whl (8.3 MB)
+   ---------------------------------------- 8.3/8.3 MB 529.9 kB/s  0:00:15
+Installing collected packages: Django, django-filter
+  Attempting uninstall: Django
+    Found existing installation: Django 4.2.28
+    Uninstalling Django-4.2.28:
+      Successfully uninstalled Django-4.2.28
+
+Successfully installed Django-6.0.2 django-filter-25.2

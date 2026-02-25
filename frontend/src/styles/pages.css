@@ -1,0 +1,12 @@
+/* Global page styles */
+.page {
+  padding: 2rem 1rem;
+  padding-top: 200px !important; /* Further increased header clearance */
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .page {
+    color: #d7eef1;
+  }
+}
